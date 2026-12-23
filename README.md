@@ -1,6 +1,6 @@
 # <div align="center">
 
-# ⚡ ZKMNEXT GAME TURBO (v1.3.0)
+# ⚡ ZKMNEXT GAME TURBO v1.3.0
 
 **Next-Generation Android Game Performance Optimizer & Floating Overlay Suite**
 
